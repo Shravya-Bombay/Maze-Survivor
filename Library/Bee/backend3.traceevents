@@ -1,0 +1,578 @@
+{ "cat":"", "pid":12345, "tid":0, "ts":0, "ph":"M", "name":"process_name", "args": { "name":"bee_backend" } }
+,{ "pid":12345, "tid":0, "ts":1758566910103143, "dur":58, "ph":"X", "name": "IPC_Client_InitializeAndConnectToParent",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1758566910103234, "dur":39548, "ph":"X", "name": "DriverInitData",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1758566910142794, "dur":165, "ph":"X", "name": "RemoveStaleOutputs",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1758566910143026, "dur":466, "ph":"X", "name": "BuildQueueInit",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1758566910143667, "dur":59, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/level1" }}
+,{ "pid":12345, "tid":0, "ts":1758566910143861, "dur":55, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/sharedassets0.assets" }}
+,{ "pid":12345, "tid":0, "ts":1758566910143996, "dur":51, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":0, "ts":1758566910146901, "dur":51, "ph":"X", "name": "EmitFirstTimeEnqueue",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":0, "ts":1758566910143539, "dur":4963, "ph":"X", "name": "EnqueueRequestedNodes",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1758566910148505, "dur":2240206, "ph":"X", "name": "WaitForBuildFinished", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1758566912388971, "dur":2347, "ph":"X", "name": "Tundra",  "args": { "detail":"Write AllBuiltNodes" }}
+,{ "pid":12345, "tid":1, "ts":1758566910144353, "dur":4218, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1758566910148581, "dur":1464, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1758566910150046, "dur":1729, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1758566910151776, "dur":1304, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1758566910153081, "dur":1877, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1758566910154959, "dur":8332, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1758566910163302, "dur":137, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/mconfig/config.xml" }}
+,{ "pid":12345, "tid":1, "ts":1758566910163465, "dur":63, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":1, "ts":1758566910163549, "dur":59, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/4.0/web.config" }}
+,{ "pid":12345, "tid":1, "ts":1758566910163632, "dur":189, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":1, "ts":1758566910163842, "dur":83, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Resources/unity default resources" }}
+,{ "pid":12345, "tid":1, "ts":1758566910164016, "dur":153, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/resources.assets" }}
+,{ "pid":12345, "tid":1, "ts":1758566910164170, "dur":2175, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1758566910166371, "dur":117531, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910166346, "dur":117559, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910285126, "dur":162, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1758566910283942, "dur":1369, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.TilemapModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910285343, "dur":277048, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910285316, "dur":277079, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910562618, "dur":11987, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UIElementsModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910574632, "dur":1670, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Networking.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910574612, "dur":1694, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Networking.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910576348, "dur":1136, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Networking.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910577509, "dur":49792, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Telemetry.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910577490, "dur":49815, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Telemetry.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910627351, "dur":1172, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Telemetry.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910628541, "dur":81743, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.MarshallingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910628526, "dur":81761, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.MarshallingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910710325, "dur":1184, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.MarshallingModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910711535, "dur":97522, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910711512, "dur":97548, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910809250, "dur":1566, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Data.DataSetExtensions.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910810855, "dur":83317, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\netstandard.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910810822, "dur":83352, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910894205, "dur":3722, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/netstandard.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910898073, "dur":141499, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Net.Http.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566910897931, "dur":141643, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911039613, "dur":77, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":1, "ts":1758566911039695, "dur":2627, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Net.Http.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911042347, "dur":135634, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Numerics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911042327, "dur":135657, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911178020, "dur":1504, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Numerics.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911179547, "dur":296880, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911179530, "dur":296900, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911476466, "dur":1614, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.TextMeshPro.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911478108, "dur":49398, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911478085, "dur":49423, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911527547, "dur":1123, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.ScreenCaptureModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911528708, "dur":386870, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911528674, "dur":386916, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911915647, "dur":1683, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.IO.Compression.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911917354, "dur":5146, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Purchasing.WinRTStub.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911917336, "dur":5169, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.WinRTStub.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911922551, "dur":1163, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.WinRTStub.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911923737, "dur":3153, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Environments.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911923719, "dur":3174, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Environments.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911926934, "dur":1213, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Environments.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911928292, "dur":2904, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Purchasing.AppleCore.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911928153, "dur":3045, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.AppleCore.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911931233, "dur":1102, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.AppleCore.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911932388, "dur":108230, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566911932363, "dur":108258, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566912040658, "dur":1391, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.ParticleSystemModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566912042073, "dur":164664, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566912042055, "dur":164685, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566912206778, "dur":1254, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Physics2DModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566912208053, "dur":136165, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566912208036, "dur":136185, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566912344259, "dur":1402, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.AudioModule.dll" }}
+,{ "pid":12345, "tid":1, "ts":1758566912345667, "dur":42943, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566910144287, "dur":4241, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566910151252, "dur":1350, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.31f1/Editor/Data/il2cpp/build/deploy" }}
+,{ "pid":12345, "tid":2, "ts":1758566910152603, "dur":8438, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.31f1/Editor/Data/il2cpp/libil2cpp" }}
+,{ "pid":12345, "tid":2, "ts":1758566910161041, "dur":120, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.31f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport" }}
+,{ "pid":12345, "tid":2, "ts":1758566910161161, "dur":1606, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.31f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono" }}
+,{ "pid":12345, "tid":2, "ts":1758566910162767, "dur":106, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.31f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/Variations/win64_player_nondevelopment_mono/Data/Resources" }}
+,{ "pid":12345, "tid":2, "ts":1758566910162873, "dur":238, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"C:/Program Files/Unity/Hub/Editor/6000.0.31f1/Editor/Data/Tools/BuildPipeline" }}
+,{ "pid":12345, "tid":2, "ts":1758566910163112, "dur":114, "ph":"X", "name": "CheckGlobSignature",  "args": { "detail":"Library/PlayerDataCache/Win642/Data" }}
+,{ "pid":12345, "tid":2, "ts":1758566910148537, "dur":14746, "ph":"X", "name": "CheckDagSignatures",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566910163303, "dur":65, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"WriteResponseFile Library/Bee/artifacts/rsp/2796602962068353000.rsp" }}
+,{ "pid":12345, "tid":2, "ts":1758566910163392, "dur":1367, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"UnityLinker E:/Games/Awesome Maze Warrior/Library/Bee/artifacts/unitylinker_dwek.traceevents" }}
+,{ "pid":12345, "tid":2, "ts":1758566910164760, "dur":839, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566910166366, "dur":62109, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910166347, "dur":62130, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910231259, "dur":1643, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.EnterpriseServices.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910232927, "dur":129477, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910232908, "dur":129499, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910362420, "dur":73, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566910363648, "dur":253, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566910362498, "dur":1466, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.SubsystemsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910364004, "dur":488428, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910363968, "dur":488467, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910852478, "dur":3486, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.CoreModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910855995, "dur":106535, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Transactions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910855971, "dur":106562, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910962543, "dur":170, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566910965289, "dur":175, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566910962719, "dur":2765, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Transactions.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910965514, "dur":215571, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566910965489, "dur":215599, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911181101, "dur":173, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566911181279, "dur":1726, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Newtonsoft.Json.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911183032, "dur":73149, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Purchasing.Common.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911183011, "dur":73173, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Purchasing.Common.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911256197, "dur":74, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566911256276, "dur":4461, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Purchasing.Common.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911260762, "dur":129784, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911260742, "dur":129807, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911392292, "dur":88, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566911390590, "dur":1810, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Timeline.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911392445, "dur":102742, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911392419, "dur":102771, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911495203, "dur":185, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566911496804, "dur":75, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566911495393, "dur":1545, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.TextRenderingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911496968, "dur":106230, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Purchasing.Codeless.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911496944, "dur":106259, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.Codeless.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911603281, "dur":1437, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.Codeless.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911604739, "dur":284286, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Analytics.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911604722, "dur":284306, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Analytics.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911889073, "dur":90, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566911889169, "dur":1516, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Analytics.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911890707, "dur":46764, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911890690, "dur":46784, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911937487, "dur":70, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566911937562, "dur":2044, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.TerrainPhysicsModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911939632, "dur":47250, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911939612, "dur":47273, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911986897, "dur":73, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566911986975, "dur":1373, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.CrashReportingModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911988370, "dur":61421, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SpatialTracking.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566911988353, "dur":61441, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.SpatialTracking.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912049843, "dur":3920, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.SpatialTracking.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912053795, "dur":77159, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912053771, "dur":77187, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912130970, "dur":106, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566912144851, "dur":79, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566912131082, "dur":13898, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.SubstanceModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912145032, "dur":81378, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912144985, "dur":81427, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912226424, "dur":167, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566912228898, "dur":124, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":2, "ts":1758566912226597, "dur":2440, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.ClusterRendererModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912229065, "dur":141640, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912229041, "dur":141667, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912370745, "dur":1381, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.IMGUIModule.dll" }}
+,{ "pid":12345, "tid":2, "ts":1758566912372131, "dur":16396, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910144332, "dur":4214, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910148567, "dur":1925, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910150492, "dur":1222, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910151714, "dur":1336, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910153051, "dur":1550, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910154602, "dur":1449, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910156051, "dur":7303, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910163356, "dur":404, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/4.5/web.config" }}
+,{ "pid":12345, "tid":3, "ts":1758566910163945, "dur":86, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/sharedassets1.resource" }}
+,{ "pid":12345, "tid":3, "ts":1758566910164048, "dur":106, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/globalgamemanagers.assets.resS" }}
+,{ "pid":12345, "tid":3, "ts":1758566910164155, "dur":2189, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910166370, "dur":134241, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910166345, "dur":134269, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910300626, "dur":72, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910308786, "dur":95, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910300704, "dur":8203, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.PhysicsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910308945, "dur":282480, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Purchasing.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910308916, "dur":282512, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910591466, "dur":1572, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910593059, "dur":1395, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Threading.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910593043, "dur":1413, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Threading.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910594523, "dur":1011, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Threading.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910595562, "dur":65295, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Scheduler.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910595539, "dur":65321, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Scheduler.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910662331, "dur":67, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910660898, "dur":1593, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Scheduler.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910662519, "dur":98077, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910662495, "dur":98103, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910760622, "dur":1920, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.AssetBundleModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910762564, "dur":75344, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910762546, "dur":75365, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910837924, "dur":176, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910838106, "dur":9136, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910847269, "dur":67009, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910847249, "dur":67032, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910914292, "dur":148, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566910914445, "dur":2843, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910917315, "dur":184668, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566910917293, "dur":184692, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911101996, "dur":183, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566911102185, "dur":2180, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Xml.Linq.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911104394, "dur":400697, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Xml.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911104371, "dur":400723, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911505132, "dur":4914, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Xml.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911510082, "dur":45810, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911510052, "dur":45843, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911555907, "dur":74, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566911555985, "dur":1395, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911557418, "dur":59063, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AMDModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911557386, "dur":59098, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.AMDModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911616495, "dur":81, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566911616582, "dur":1809, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.AMDModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911618411, "dur":67653, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911618395, "dur":67673, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911686119, "dur":1635, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.NVIDIAModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911687785, "dur":101438, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911687761, "dur":101465, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911789272, "dur":2190, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911791505, "dur":51954, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911791468, "dur":51994, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911843477, "dur":189, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566911843673, "dur":3141, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.VRModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911846838, "dur":43720, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911846819, "dur":43756, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911890588, "dur":66, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566911890660, "dur":1500, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.GIModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911892184, "dur":72105, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Registration.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911892165, "dur":72126, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Registration.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911964308, "dur":2503, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Registration.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911966833, "dur":42121, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ShaderVariantAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566911966816, "dur":42141, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912008992, "dur":1893, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912010913, "dur":48325, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912010892, "dur":48349, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912059281, "dur":3125, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityCurlModule.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912062448, "dur":84755, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Analytics.DataPrivacy.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912062412, "dur":84793, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Analytics.DataPrivacy.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912147212, "dur":82, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":3, "ts":1758566912147297, "dur":1808, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Analytics.DataPrivacy.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912149142, "dur":212334, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912149111, "dur":212367, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912361508, "dur":1295, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.ComponentModel.Composition.dll" }}
+,{ "pid":12345, "tid":3, "ts":1758566912362809, "dur":25645, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566910144358, "dur":4229, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566910148594, "dur":1635, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566910150230, "dur":1376, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566910151607, "dur":1562, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566910153169, "dur":1733, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566910154902, "dur":400, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566910155302, "dur":7987, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566910163303, "dur":302, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/UnityCrashHandler64.exe" }}
+,{ "pid":12345, "tid":4, "ts":1758566910163606, "dur":63, "ph":"X", "name": "OutputFilesMissingFor",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566910163676, "dur":93, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/2.0/machine.config" }}
+,{ "pid":12345, "tid":4, "ts":1758566910163812, "dur":56, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/2.0/web.config" }}
+,{ "pid":12345, "tid":4, "ts":1758566910163886, "dur":61, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/UnityPlayer.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910164020, "dur":91, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/level0" }}
+,{ "pid":12345, "tid":4, "ts":1758566910164136, "dur":2211, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566910166373, "dur":129066, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910166348, "dur":129094, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910295483, "dur":1518, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.TerrainModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910297026, "dur":130903, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910297008, "dur":130924, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910427976, "dur":1335, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.GameCenterModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910429362, "dur":109285, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Advertisements.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910429319, "dur":109330, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Advertisements.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910538714, "dur":937, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Advertisements.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910539673, "dur":56976, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910539654, "dur":57000, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910596705, "dur":6388, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.LocalizationModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910603206, "dur":198165, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910603098, "dur":198295, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910801435, "dur":1455, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.ServiceModel.Internals.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910802914, "dur":284786, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Data.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566910802897, "dur":284806, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911087719, "dur":93, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566911087817, "dur":5200, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Data.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911093041, "dur":309877, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911093023, "dur":309898, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911402960, "dur":5443, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Security.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911408432, "dur":143022, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.HierarchyCoreModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911408410, "dur":143046, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.HierarchyCoreModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911551490, "dur":1941, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.HierarchyCoreModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911553451, "dur":44132, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911553436, "dur":44163, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911597633, "dur":1437, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.TLSModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911599095, "dur":110277, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911599076, "dur":110298, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911709406, "dur":1692, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.VFXModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911711185, "dur":100263, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911711103, "dur":100348, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911811463, "dur":1289, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":4, "ts":1758566911812759, "dur":1302, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.AIModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911814084, "dur":235269, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Configuration.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566911814067, "dur":235289, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912049398, "dur":1305, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Configuration.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912050733, "dur":86695, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912050715, "dur":86716, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912137469, "dur":1525, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.HotReloadModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912139023, "dur":68630, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912139001, "dur":68654, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912207681, "dur":1188, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.SharedInternalsModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912208893, "dur":114648, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912208873, "dur":114670, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912323582, "dur":1309, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.VideoModule.dll" }}
+,{ "pid":12345, "tid":4, "ts":1758566912324897, "dur":63780, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1758566910144373, "dur":4228, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1758566910148611, "dur":1473, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1758566910150085, "dur":1432, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1758566910151518, "dur":1289, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1758566910152807, "dur":1266, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1758566910154074, "dur":454, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1758566910154528, "dur":1515, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1758566910156044, "dur":7241, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1758566910163407, "dur":1061, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"AddBootConfigGUID Library/Bee/artifacts/WinPlayerBuildProgram/boot.config" }}
+,{ "pid":12345, "tid":5, "ts":1758566910164506, "dur":1850, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":5, "ts":1758566910166387, "dur":129381, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910166362, "dur":129408, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910295811, "dur":3623, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.PropertiesModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910299471, "dur":325366, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910299440, "dur":325400, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910624865, "dur":2973, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.AndroidJNIModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910627860, "dur":43898, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.MultiplayerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910627843, "dur":43918, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.MultiplayerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910671814, "dur":1363, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.MultiplayerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910673225, "dur":186705, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Purchasing.Stores.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910673183, "dur":186750, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.Stores.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910859977, "dur":4274, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.Stores.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910864303, "dur":485820, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\mscorlib.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566910864257, "dur":485869, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911350162, "dur":6008, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/mscorlib.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911356198, "dur":88019, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Multiplayer.Center.Common.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911356175, "dur":88044, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Multiplayer.Center.Common.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911444255, "dur":1922, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Multiplayer.Center.Common.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911446194, "dur":55246, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911446180, "dur":55263, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911501478, "dur":1210, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.JSONSerializeModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911502709, "dur":152662, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911502692, "dur":152682, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911655415, "dur":2036, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.AccessibilityModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911657577, "dur":52105, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.GraphicsStateCollectionSerializerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911657456, "dur":52228, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911709705, "dur":2200, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911711945, "dur":138392, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911711909, "dur":138431, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911850383, "dur":1511, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.XRModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911852009, "dur":233408, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566911851899, "dur":233521, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566912085450, "dur":3128, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityAnalyticsModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566912088601, "dur":88999, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.XR.LegacyInputHelpers.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566912088582, "dur":89021, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.XR.LegacyInputHelpers.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566912177641, "dur":1223, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.XR.LegacyInputHelpers.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566912178928, "dur":208018, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566912178879, "dur":208069, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":5, "ts":1758566912386973, "dur":1418, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityWebRequestModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910144421, "dur":4198, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910148626, "dur":1452, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910150079, "dur":1460, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910151539, "dur":1367, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910152906, "dur":1954, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910154861, "dur":1332, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910156194, "dur":7101, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910163303, "dur":172, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/browscap.ini" }}
+,{ "pid":12345, "tid":6, "ts":1758566910163527, "dur":78, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":6, "ts":1758566910163629, "dur":58, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1758566910163710, "dur":71, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1758566910163794, "dur":54, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx" }}
+,{ "pid":12345, "tid":6, "ts":1758566910163849, "dur":143, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910164061, "dur":118, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/globalgamemanagers.assets" }}
+,{ "pid":12345, "tid":6, "ts":1758566910164180, "dur":2208, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910166407, "dur":61721, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910166388, "dur":61742, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910234657, "dur":80, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910229513, "dur":5267, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.SpriteMaskModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910234832, "dur":166944, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.InputForUIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910234785, "dur":166994, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.InputForUIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910401790, "dur":63, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910406235, "dur":79, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910401858, "dur":4474, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.InputForUIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910406360, "dur":3135, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Purchasing.SecurityStub.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910406337, "dur":3170, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.SecurityStub.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910412148, "dur":84, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910409543, "dur":2743, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.SecurityStub.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910412349, "dur":63843, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Purchasing.SecurityCore.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910412291, "dur":63903, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.SecurityCore.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910476223, "dur":1046, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.SecurityCore.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910477307, "dur":85765, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910477273, "dur":85801, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910563125, "dur":10320, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.VehiclesModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910573503, "dur":50243, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910573454, "dur":50295, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910623780, "dur":1301, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.ClusterInputModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910625111, "dur":137284, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910625085, "dur":137311, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910764228, "dur":74, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566910762444, "dur":1879, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.InputLegacyModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910764347, "dur":548259, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Core.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566910764327, "dur":548282, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911312645, "dur":2113, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Core.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911314782, "dur":357876, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Drawing.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911314764, "dur":357898, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911672677, "dur":88, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566911672771, "dur":1871, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Drawing.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911674669, "dur":69788, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911674647, "dur":69812, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911744471, "dur":152, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566911750840, "dur":70, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566911744628, "dur":6325, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911751013, "dur":47869, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911750957, "dur":47937, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911798906, "dur":68, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566911798979, "dur":1143, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.ARModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911800144, "dur":91443, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911800127, "dur":91463, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911891602, "dur":68, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566911891674, "dur":1580, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UIModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911893284, "dur":70879, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911893262, "dur":70905, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911965699, "dur":79, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566911964245, "dur":1578, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.IO.Compression.FileSystem.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911965888, "dur":51338, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566911965846, "dur":51383, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912017245, "dur":823, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566912020660, "dur":194, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566912018075, "dur":2800, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912020918, "dur":184268, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912020882, "dur":184307, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912205229, "dur":3200, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.AnimationModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912208451, "dur":98117, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912208432, "dur":98139, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912306582, "dur":72, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566912308370, "dur":159, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566912306659, "dur":1920, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.ClothModule.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912308611, "dur":1481, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Purchasing.AppleMacosStub.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912308584, "dur":1511, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.AppleMacosStub.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912310108, "dur":416, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566912312136, "dur":66, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":6, "ts":1758566912310531, "dur":1690, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.AppleMacosStub.dll" }}
+,{ "pid":12345, "tid":6, "ts":1758566912312225, "dur":76270, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910144464, "dur":4207, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910148679, "dur":1414, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910150094, "dur":1299, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910151393, "dur":1229, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910152622, "dur":1563, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910154186, "dur":223, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910154410, "dur":1529, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910155939, "dur":7348, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910163410, "dur":80, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/4.5/settings.map" }}
+,{ "pid":12345, "tid":7, "ts":1758566910163616, "dur":109, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/4.0/machine.config" }}
+,{ "pid":12345, "tid":7, "ts":1758566910163769, "dur":58, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser" }}
+,{ "pid":12345, "tid":7, "ts":1758566910163845, "dur":60, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/D3D12/D3D12Core.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910163949, "dur":182, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/sharedassets1.assets.resS" }}
+,{ "pid":12345, "tid":7, "ts":1758566910164133, "dur":2218, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910166373, "dur":278150, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910166352, "dur":278174, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910445080, "dur":2032, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.Runtime.Serialization.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910447149, "dur":54957, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910447122, "dur":54987, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910502125, "dur":94, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910502225, "dur":1624, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.DSPGraphModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910503923, "dur":2017, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Device.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910503854, "dur":2090, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Device.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910505956, "dur":65, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910508738, "dur":83, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910506027, "dur":2841, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Device.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910508935, "dur":250734, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910508872, "dur":250799, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910759685, "dur":280, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910761910, "dur":58, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910759972, "dur":2042, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.VirtualTexturingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910762083, "dur":62412, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910762040, "dur":62460, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910824513, "dur":184, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910826587, "dur":93, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566910824702, "dur":1999, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910826726, "dur":196352, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.AI.Navigation.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566910826706, "dur":196375, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.AI.Navigation.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911023095, "dur":199, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566911025439, "dur":67, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566911023300, "dur":2225, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.AI.Navigation.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911025550, "dur":114930, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911025529, "dur":114953, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911140494, "dur":87, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566911143398, "dur":185, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566911140586, "dur":3015, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Assembly-CSharp.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911143707, "dur":807933, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Mono.Security.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911143607, "dur":808035, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911951676, "dur":2929, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Mono.Security.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911954637, "dur":1369, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Purchasing.AppleStub.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911954611, "dur":1398, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.AppleStub.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911956045, "dur":1179, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.AppleStub.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911957250, "dur":1419, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.Purchasing.WinRTCore.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911957231, "dur":1441, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.WinRTCore.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911958709, "dur":1102, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.Purchasing.WinRTCore.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911959838, "dur":57388, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566911959816, "dur":57413, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912017249, "dur":87, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566912017342, "dur":1165, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912018534, "dur":50422, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912018513, "dur":50446, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912068995, "dur":1159, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.StreamingModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912070180, "dur":76967, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912070159, "dur":76991, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912147163, "dur":67, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566912147235, "dur":2404, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.ImageConversionModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912149663, "dur":59335, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Configuration.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912149642, "dur":59358, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Configuration.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912209048, "dur":1019, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Configuration.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912210090, "dur":40571, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912210071, "dur":40593, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912250703, "dur":71, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":7, "ts":1758566912250779, "dur":1218, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UmbraModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912252029, "dur":60413, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912252001, "dur":60443, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912312490, "dur":3413, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.InputModule.dll" }}
+,{ "pid":12345, "tid":7, "ts":1758566912315909, "dur":72575, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566910144509, "dur":4179, "ph":"X", "name": "FirstLock",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566910148689, "dur":1302, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566910149992, "dur":1194, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566910151187, "dur":1194, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566910152382, "dur":1527, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566910153910, "dur":1576, "ph":"X", "name": "EarlyStatNonGeneratedFile",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566910155487, "dur":7806, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566910163303, "dur":105, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/config" }}
+,{ "pid":12345, "tid":8, "ts":1758566910163437, "dur":121, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/4.5/machine.config" }}
+,{ "pid":12345, "tid":8, "ts":1758566910163582, "dur":68, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/4.0/settings.map" }}
+,{ "pid":12345, "tid":8, "ts":1758566910163673, "dur":115, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/etc/mono/2.0/settings.map" }}
+,{ "pid":12345, "tid":8, "ts":1758566910163813, "dur":127, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910164017, "dur":127, "ph":"X", "name": "EmitNodeUpToDate",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/level1" }}
+,{ "pid":12345, "tid":8, "ts":1758566910164144, "dur":2205, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566910166366, "dur":132342, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Internal.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910166350, "dur":132362, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Internal.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910298750, "dur":6346, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Internal.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910305122, "dur":44377, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910305102, "dur":44399, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910349534, "dur":1286, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.WindModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910350841, "dur":48324, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910350824, "dur":48344, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910399209, "dur":1113, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.GridModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910400348, "dur":49986, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910400327, "dur":50010, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910450372, "dur":2283, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityTestProtocolModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910452825, "dur":84949, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910452661, "dur":85116, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910537819, "dur":1547, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.DirectorModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910539388, "dur":1650, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Environments.Internal.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910539370, "dur":1670, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Environments.Internal.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910541079, "dur":1558, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Environments.Internal.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910542663, "dur":57065, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910542643, "dur":57087, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910599773, "dur":5812, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UnityConnectModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910605614, "dur":58614, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910605593, "dur":58638, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910664268, "dur":1157, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.SpriteShapeModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910665448, "dur":60197, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910665431, "dur":60216, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910725684, "dur":1092, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.ContentLoadModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910726799, "dur":1509, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\Unity.Services.Core.Analytics.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910726781, "dur":1530, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Analytics.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910728350, "dur":1268, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/Unity.Services.Core.Analytics.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910729643, "dur":53494, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910729623, "dur":53517, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910783151, "dur":160, "ph":"X", "name": "EmitNodeStart",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566910783317, "dur":4323, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.PerformanceReportingModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910787743, "dur":75738, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910787703, "dur":75780, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910863516, "dur":1094, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910864628, "dur":334365, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\System.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566910864614, "dur":334380, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566911199025, "dur":3513, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/System.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566911202569, "dur":498620, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566911202545, "dur":498646, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566911701227, "dur":1786, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.UI.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566911703165, "dur":627415, "ph":"X", "name": "ComputeFileSignatureSha1",  "args": { "detail":"Library\\Bee\\artifacts\\WinPlayerBuildProgram\\ManagedStripped\\UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566911703018, "dur":627585, "ph":"X", "name": "CheckInputSignature",  "args": { "detail":"CopyFiles build/Awesome Maze Warrior_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566912332381, "dur":128, "ph":"X", "name": "EmitNodeFinish",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":8, "ts":1758566912330639, "dur":1889, "ph":"X", "name": "CopyFiles",  "args": { "detail":"build/Awesome Maze Warrior_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll" }}
+,{ "pid":12345, "tid":8, "ts":1758566912332531, "dur":56184, "ph":"X", "name": "WaitingForWork", "cname":"thread_state_sleeping",  "args": { "detail":"" }}
+,{ "pid":12345, "tid":0, "ts":1758566912394762, "dur":2073, "ph":"X", "name": "ProfilerWriteOutput" }
+,

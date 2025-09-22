@@ -1,0 +1,13 @@
+<linker>
+	<assembly fullname="Assembly-CSharp" ignoreIfMissing="1">
+		<type fullname="EndPanelScript">
+			<method name="NextScene"/>
+			<method name="ReloadCurrent"/>
+		</type>
+		<type fullname="MainMenuController">
+			<method name="LoadSceneOne"/>
+			<method name="LoadSceneTwo"/>
+			<method name="LoadSceneTwo"/>
+		</type>
+	</assembly>
+</linker>
